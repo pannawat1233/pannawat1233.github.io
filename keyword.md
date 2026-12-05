@@ -1,5 +1,5 @@
 ---
-title: Pannawat Ningcharoen
+title: pannawat
 permalink: /Hash-function/
 ---
 
